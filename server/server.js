@@ -9,6 +9,7 @@ const { handleUploadErrors } = require('./middleware/upload');
 
 const { verifySchema } = require('./utils/dbSchema');
 
+
 const app = express();
 
 // Middleware
